@@ -93,7 +93,7 @@ every session:
    questions and next steps; do not record completed history from other tasks.
 
 ## When all modules are done
-- Write three social posts summarizing the overall work, a larger one around 1200 characters, not exact, but then shorter ones exactly 475, and 260 characters respectively.
+- Write three social posts summarizing the overall work, a larger one around 1200 characters, not exact, but then shorter ones around 475, and 260 characters respectively - close enough is good enough - do not try to match the character lengths exactly.
 - Save them as `social-1200.txt`, `social-480.txt`, `social-260.txt` in
   `tmp/<short-name>/`, where `<short-name>` is 2–4 lowercase hyphenated
   words describing the core of the task (e.g. `auth-module-refactor`).
